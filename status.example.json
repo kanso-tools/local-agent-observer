@@ -1,0 +1,8 @@
+{
+  "agent_name": "local-batch-worker",
+  "state": "running",
+  "message": "Step 2/4: indexing markdown notes",
+  "updated_at": "2026-12-22T07:45:00+00:00",
+  "progress": 50,
+  "log_path": "./examples/demo_agent.log"
+}

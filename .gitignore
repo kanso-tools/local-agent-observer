@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+status.json
+*.log
+.DS_Store
